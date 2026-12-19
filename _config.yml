@@ -129,8 +129,10 @@ author:
 # Site Footer
 footer:
   links:
-    - label: "Twitter"
-      url: "https://twitter.com/emipws"
+    - label: "LinkedIn"
+      url: "https://www.linkedin.com/company/eye-movements-in-programming"
+    - label: "X (Twitter)"
+      url: "https://x.com/emipws"
     - label: "Facebook"
       url: "https://www.facebook.com/emipws/"
 
