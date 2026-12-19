@@ -1,0 +1,57 @@
+/* Data correction challenge page (pages/challenge.md): Figure 1 (_scanpath.scss),
+   the scoring equations, and the citation lists with their APA/BibTeX switch
+   (_includes/citations.html, switched in emip.js). */
+
+.page .scanpath { margin: 1.75rem 0 2rem; }
+
+.formula {
+  font-family: var(--mono);
+  font-size: 0.9rem;
+  padding: 0.8rem 1rem;
+  background: var(--paper-2);
+  border-left: 2px solid var(--accent);
+}
+
+.cite-switch {
+  display: inline-flex;
+  margin: 0.25rem 0 0.9rem;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.cite-switch[hidden] { display: none; }
+.cite-switch button {
+  font: 500 0.8125rem/1 var(--sans);
+  padding: 0.45rem 0.9rem;
+  border: 0;
+  background: none;
+  color: var(--ink-2);
+  cursor: pointer;
+}
+.cite-switch button + button { border-left: 1px solid var(--rule); }
+.cite-switch button[aria-pressed="true"] { background: var(--accent-ink); color: #fff; }
+.cite-switch button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+
+.prose .cite-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.25rem;
+}
+.prose .cite-list > li {
+  margin: 0;
+  padding: 0.7rem 0;
+  border-top: 1px solid var(--rule-soft);
+}
+.prose .cite-list > li:last-child { border-bottom: 1px solid var(--rule-soft); }
+.cite-list p { margin: 0; }
+.cite-note { font-weight: 600; margin-bottom: 0.3rem !important; }
+.cite-apa { font-size: 0.9375rem; line-height: 1.55; overflow-wrap: anywhere; }
+.prose .cite-bibtex { margin: 0; font-size: 0.8rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+
+.cite-list--numbered > li { display: grid; grid-template-columns: 2.25rem minmax(0, 1fr); }
+.cite-list--numbered .cite-num { color: var(--muted); font-size: 0.9375rem; }
+.cite-list--numbered > li > :not(.cite-num) { grid-column: 2; }
+.cite-list--numbered > li:target { background: var(--accent-wash, #eef3f8); }
+
+.cite-list[data-format="apa"] .cite-bibtex,
+.cite-list[data-format="bibtex"] .cite-apa { display: none; }

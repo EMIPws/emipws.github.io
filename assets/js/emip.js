@@ -1,5 +1,6 @@
 // emipws.org: the Menu button on smaller screens, the homepage banner
-// slideshow, and the section marker in the homepage side menu.
+// slideshow, the section marker in the homepage side menu, and on the data
+// challenge page the Figure 1 scanpath playback and the APA/BibTeX switch.
 (function () {
   "use strict";
   var root = document.documentElement;
@@ -92,4 +93,51 @@
       if (document.hidden) stop(); else if (!ticker) start();
     });
   }
+  // Figure 1 (challenge page): replays the recorded fixations in real time once on screen.
+  var fig = document.querySelector("[data-scanpath]");
+  var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (fig && !still && "IntersectionObserver" in window) {
+    var replay = fig.querySelector(".scanpath__replay");
+    var steps = fig.querySelectorAll(".scanpath__fixations g");
+    var last = steps[steps.length - 1];
+    var lastT = last ? parseInt(last.style.getPropertyValue("--t"), 10) || 0 : 0;
+    var timer;
+    var play = function () {
+      fig.classList.remove("is-playing");
+      void fig.getBoundingClientRect(); // restart CSS animations
+      fig.classList.add("is-playing");
+      if (replay) replay.hidden = true;
+      clearTimeout(timer);
+      timer = setTimeout(function () { if (replay) replay.hidden = false; }, lastT + 1000);
+    };
+    fig.classList.add("is-armed");
+    var seen = new IntersectionObserver(function (entries) {
+      if (entries[0].isIntersecting) {
+        seen.disconnect();
+        play();
+      }
+    }, { threshold: 0.4 });
+    seen.observe(fig);
+    if (replay) replay.addEventListener("click", play);
+  }
+
+  // Citations (_includes/citations.html): one APA/BibTeX switch for every list on the page.
+  var switches = document.querySelectorAll(".cite-switch");
+  var setFormat = function (format) {
+    Array.prototype.forEach.call(document.querySelectorAll(".cite-list"), function (list) {
+      list.setAttribute("data-format", format);
+    });
+    Array.prototype.forEach.call(switches, function (group) {
+      Array.prototype.forEach.call(group.querySelectorAll("button"), function (b) {
+        b.setAttribute("aria-pressed", String(b.getAttribute("data-format") === format));
+      });
+    });
+  };
+  Array.prototype.forEach.call(switches, function (group) {
+    group.hidden = false;
+    group.addEventListener("click", function (e) {
+      var b = e.target.closest("button[data-format]");
+      if (b) setFormat(b.getAttribute("data-format"));
+    });
+  });
 })();

@@ -4,6 +4,9 @@ main:
   - title: "EMIP '27"
     url: /
     section: workshop
+  - title: "Challenge '27"
+    url: /challenge/
+    section: challenge
   - title: "Past workshops"
     url: /workshop/previous-workshops/
     section: past
@@ -23,6 +26,8 @@ workshop:
     url: /#about
   - title: "Call for papers"
     url: /#call-for-papers
+  - title: "Data challenge"
+    url: /challenge/
   - title: "Dates"
     url: /#dates
   - title: "Submission"

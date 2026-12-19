@@ -8,7 +8,7 @@ url: /
 # planned  -> date and call not out yet
 # open     -> call for papers is open (set paper_deadline and submit_url)
 # program  -> program is published (set program_url)
-status: planned
+status: open
 
 host: ETRA 2027
 host_name: ACM Symposium on Eye Tracking Research & Applications
@@ -18,12 +18,12 @@ venue_note: At ETRA 2027, hosted in Pamplona
 # One sentence under the title in the banner.
 tagline: Bringing together researchers, educators, industry professionals, and technology developers interested in the use of eye tracking in software development.
 # Third fact under the banner (the first two are the dates and the place).
-format: Hybrid, full day
-format_note: Keynote, papers, world café and a social event
+format: Hybrid, half day
+format_note: Keynote, papers, posters and the data correction challenge
 host_dates: June 7–10, 2027
 workshop_date: To be announced
-paper_deadline:
-submit_url:
+paper_deadline: March 22, 2027
+submit_url: https://new.precisionconference.com/user/login?society=etra
 program_url:
 
 # Banner of the host city across the top of the homepage: one photo, or several
@@ -102,12 +102,12 @@ program_committee:
 
 # Important dates, in order. All deadlines are Anywhere on Earth.
 dates:
-  - label: Paper submission
-    date: To be announced
+  - label: Paper deadline
+    date: March 22, 2027
   - label: Notification
-    date: To be announced
+    date: April 7, 2027
   - label: Camera-ready
-    date: To be announced
+    date: April 16, 2027
   - label: Workshop
     date: June 2027 at ETRA 2027 (June 7–10), day to be announced
 
