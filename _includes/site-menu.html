@@ -12,11 +12,12 @@
   </ul>
 
   {%- case section -%}
-  {%- when 'workshop' -%}
+  {%- when 'workshop' or 'challenge' -%}
+  {%- comment -%} The challenge page is part of this year's workshop: same list, with it marked. {%- endcomment %}
   <p class="site-menu__label">EMIP {{ next.year }}</p>
   <ul class="site-menu__list">
     {%- for item in site.data.navigation.workshop -%}
-    <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+    <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
     {%- endfor -%}
   </ul>
 

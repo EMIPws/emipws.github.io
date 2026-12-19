@@ -1,0 +1,144 @@
+# Papers cited on the data correction challenge page (pages/challenge.md), in two
+# formats: `apa` (HTML, as given in the challenge document, with a DOI link added)
+# and `bibtex` (from the publisher's Crossref record). _includes/citations.html
+# lists them by id; the APA/BibTeX switch on the page changes every list at once.
+
+bednarik2020emip:
+  doi: 10.1016/j.scico.2020.102520
+  apa: 'Bednarik, R., Busjahn, T., Gibaldi, A., Ahadi, A., Bielikova, M., Crosby, M., ... & van der Linde, I. (2020). EMIP: The eye movements in programming dataset. <em>Science of Computer Programming, 198</em>, 102520.'
+  bibtex: |-
+    @article{bednarik2020emip,
+      author = {Bednarik, Roman and Busjahn, Teresa and Gibaldi, Agostino and Ahadi, Alireza and Bielikova, Maria and Crosby, Martha and Essig, Kai and Fagerholm, Fabian and Jbara, Ahmad and Lister, Raymond and Orlov, Pavel and Paterson, James and Sharif, Bonita and Sirkiä, Teemu and Stelovsky, Jan and Tvarozek, Jozef and Vrzakova, Hana and van der Linde, Ian},
+      title = {{EMIP}: The eye movements in programming dataset},
+      journal = {Science of Computer Programming},
+      volume = {198},
+      pages = {102520},
+      publisher = {Elsevier},
+      year = {2020},
+      doi = {10.1016/j.scico.2020.102520}
+    }
+
+carr2022algorithms:
+  doi: 10.3758/s13428-021-01554-0
+  apa: 'Carr, J. W., Pescuma, V. N., Furlan, M., Ktori, M., & Crepaldi, D. (2022). Algorithms for the automated correction of vertical drift in eye-tracking data. <em>Behavior Research Methods, 54</em>(1), 287–310.'
+  bibtex: |-
+    @article{carr2022algorithms,
+      author = {Carr, Jon W. and Pescuma, Valentina N. and Furlan, Michele and Ktori, Maria and Crepaldi, Davide},
+      title = {Algorithms for the automated correction of vertical drift in eye-tracking data},
+      journal = {Behavior Research Methods},
+      volume = {54},
+      number = {1},
+      pages = {287--310},
+      publisher = {Springer},
+      year = {2022},
+      doi = {10.3758/s13428-021-01554-0}
+    }
+
+almadi2025combining:
+  doi: 10.3758/s13428-025-02597-3
+  apa: 'Al Madi, N., Torra, B., Li, Y., & Tariq, N. (2025). Combining automation and expertise: A semi-automated approach to correcting eye-tracking data in reading tasks. <em>Behavior Research Methods, 57</em>(2), 72.'
+  bibtex: |-
+    @article{almadi2025combining,
+      author = {Al Madi, Naser and Torra, Brett and Li, Yixin and Tariq, Najam},
+      title = {Combining automation and expertise: A semi-automated approach to correcting eye-tracking data in reading tasks},
+      journal = {Behavior Research Methods},
+      volume = {57},
+      number = {2},
+      pages = {72},
+      publisher = {Springer},
+      year = {2025},
+      doi = {10.3758/s13428-025-02597-3}
+    }
+
+busjahn2015eye:
+  doi: 10.1109/icpc.2015.36
+  apa: 'Busjahn, T., Bednarik, R., Begel, A., Crosby, M., Paterson, J. H., Schulte, C., ... & Tamm, S. (2015, May). Eye movements in code reading: Relaxing the linear order. In <em>2015 IEEE 23rd International Conference on Program Comprehension</em> (pp. 255–265). IEEE.'
+  bibtex: |-
+    @inproceedings{busjahn2015eye,
+      author = {Busjahn, Teresa and Bednarik, Roman and Begel, Andrew and Crosby, Martha and Paterson, James H. and Schulte, Carsten and Sharif, Bonita and Tamm, Sascha},
+      title = {Eye movements in code reading: Relaxing the linear order},
+      booktitle = {2015 {IEEE} 23rd International Conference on Program Comprehension ({ICPC})},
+      pages = {255--265},
+      publisher = {IEEE},
+      year = {2015},
+      doi = {10.1109/icpc.2015.36}
+    }
+
+almadi2024advancing:
+  doi: 10.16910/jemr.17.1.4
+  apa: 'Al Madi, N. (2024). Advancing dynamic-time warp techniques for correcting eye tracking data in reading source code. <em>Journal of Eye Movement Research, 17</em>(1), 4.'
+  bibtex: |-
+    @article{almadi2024advancing,
+      author = {Al Madi, Naser},
+      title = {Advancing dynamic-time warp techniques for correcting eye tracking data in reading source code},
+      journal = {Journal of Eye Movement Research},
+      volume = {17},
+      number = {1},
+      pages = {4},
+      year = {2024},
+      doi = {10.16910/jemr.17.1.4}
+    }
+
+almadi2025identifying:
+  doi: 10.1145/3725838
+  apa: 'Al Madi, N. (2025). Identifying Eye Movement Patterns for An Adaptive Approach to Correcting Eye Tracking Data in Reading Tasks. <em>Proceedings of the ACM on Human-Computer Interaction, 9</em>(3), 1–16.'
+  bibtex: |-
+    @article{almadi2025identifying,
+      author = {Al Madi, Naser},
+      title = {Identifying eye movement patterns for an adaptive approach to correcting eye tracking data in reading tasks},
+      journal = {Proceedings of the {ACM} on Human-Computer Interaction},
+      volume = {9},
+      number = {3},
+      pages = {1--16},
+      publisher = {ACM},
+      year = {2025},
+      doi = {10.1145/3725838}
+    }
+
+kaltenberger2026sure:
+  doi: 10.1145/3803540
+  apa: 'Kaltenberger, F., Chen, W. L., Thaqi, E., & Kasneci, E. (2026). Sure About That Line? Approaching Confidence-Based, Real-Time Line Assignment in Reading Gaze Data. <em>Proceedings of the ACM on Computer Graphics and Interactive Techniques, 9</em>(2), 1–22.'
+  bibtex: |-
+    @article{kaltenberger2026sure,
+      author = {Kaltenberger, Franziska and Chen, Wei-Ling and Thaqi, Enkeleda and Kasneci, Enkelejda},
+      title = {Sure about that line? Approaching confidence-based, real-time line assignment in reading gaze data},
+      journal = {Proceedings of the {ACM} on Computer Graphics and Interactive Techniques},
+      volume = {9},
+      number = {2},
+      pages = {1--22},
+      publisher = {ACM},
+      year = {2026},
+      doi = {10.1145/3803540}
+    }
+
+shangareev2026gazemorph:
+  doi: 10.1145/3806035
+  apa: 'Shangareev, A., & Stupnikov, S. (2026). GazeMorph: Reducing Eye-Tracking Measurement Error by Fixation-to-Content Alignment. <em>Proceedings of the ACM on Human-Computer Interaction, 10</em>(3), 1–15.'
+  bibtex: |-
+    @article{shangareev2026gazemorph,
+      author = {Shangareev, Almaz and Stupnikov, Sergey},
+      title = {{GazeMorph}: Reducing eye-tracking measurement error by fixation-to-content alignment},
+      journal = {Proceedings of the {ACM} on Human-Computer Interaction},
+      volume = {10},
+      number = {3},
+      pages = {1--15},
+      publisher = {ACM},
+      year = {2026},
+      doi = {10.1145/3806035}
+    }
+
+mercier2024dual:
+  doi: 10.1109/tpami.2024.3411938
+  apa: 'Mercier, T. M., Budka, M., Vasilev, M. R., Kirkby, J. A., Angele, B., & Slattery, T. J. (2024). Dual input stream transformer for vertical drift correction in eye-tracking reading data. <em>IEEE Transactions on Pattern Analysis and Machine Intelligence, 46</em>(12), 8715–8726.'
+  bibtex: |-
+    @article{mercier2024dual,
+      author = {Mercier, Thomas M. and Budka, Marcin and Vasilev, Martin R. and Kirkby, Julie A. and Angele, Bernhard and Slattery, Timothy J.},
+      title = {Dual input stream transformer for vertical drift correction in eye-tracking reading data},
+      journal = {{IEEE} Transactions on Pattern Analysis and Machine Intelligence},
+      volume = {46},
+      number = {12},
+      pages = {8715--8726},
+      publisher = {IEEE},
+      year = {2024},
+      doi = {10.1109/tpami.2024.3411938}
+    }

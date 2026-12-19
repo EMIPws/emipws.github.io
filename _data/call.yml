@@ -1,7 +1,7 @@
 # Call for papers, data challenge and submission rules on the homepage.
-# Replace with the new call each year and update `source`.
+# Replace with the new call each year and update `source` (leave it empty to hide it).
 
-source: From the EMIP 2027 workshop proposal. Deadlines and submission details will follow with the full call.
+source:
 
 intro: >-
   EMIP 2027 welcomes a variety of contributions, such as empirical studies, investigations
@@ -9,31 +9,37 @@ intro: >-
   meta-studies, including method validation. Topics of interest include:
 
 topics:
-  - title: Eye tracking data and analysis
+  - title: Eye Tracking Data and Analysis
     text: Techniques for identifying and analyzing meaningful data abstractions in eye movement research.
-  - title: Cognitive models and cognition
-    text: Cognitive processes involved in software development, program comprehension and programming education.
-  - title: Program representation, language paradigms and syntax
-    text: Impact of textual, graphical and diagram-based program representations and language features on programmer performance and understanding.
-  - title: Learner behavior and challenges
-    text: How learners read, write and debug code and acquire new skills, and the obstacles they face along the way.
-  - title: Applications of eye tracking
-    text: Program comprehension, debugging, requirements traceability and change tracking.
-  - title: Tool and process innovation
-    text: Tools and processes that use eye tracking to improve programming practice, including visualizations of program execution.
-  - title: Accessibility and programming assistance
-    text: Programming assistance and accessibility through eye tracking technologies.
-  - title: Multimodal sensing
-    text: Eye tracking combined with other sensors, such as fMRI, EEG, GSR and fNIRS.
-  - title: Collaborative eye tracking
-    text: Multi-person eye tracking, for example in pair programming and collaborative problem solving.
-  - title: Datasets and platforms for research
-    text: Eye gaze datasets, such as the EMIP dataset, and platforms that support reproducible experiments.
-  - title: Agentic software development and human–agent interaction
-    text: AI agents that plan, code, test, debug and review, and how developers oversee, delegate to, verify and trust them, as observed through eye tracking.
+  - title: Cognitive Models and Cognition
+    text: Exploration of cognitive processes involved in software development, program comprehension and programming education.
+  - title: Program Representation, Language Paradigms and Syntax
+    text: Impact of program representations (textual, graphical, diagram-based) and language features on programmer performance and understanding.
+  - title: Learner Behavior and Challenges
+    text: Investigation into how learners read, write, debug code, and acquire new skills, as well as obstacles they face during these processes.
+  - title: Applications of Eye Tracking
+    text: Use of eye tracking in tasks such as program comprehension, debugging, requirements traceability, and change tracking.
+  - title: Tool and Process Innovation
+    text: Development and assessment of tools and processes that utilize eye tracking to enhance programming practices, including visualizations for program execution.
+  - title: Accessibility and Programming Assistance
+    text: Innovations in programming assistance and accessibility through eye tracking technologies.
+  - title: Multimodal Sensing
+    text: Integration of eye tracking with other sensors (e.g., fMRI, EEG, GSR, fNIRS) for enriched data collection and analysis.
+  - title: Collaborative Eye Tracking
+    text: Studies involving multi-person eye tracking, such as in pair programming and collaborative problem-solving scenarios.
+  - title: Datasets and Platforms for Research
+    text: Development and use of eye gaze datasets, such as the EMIP dataset, and platforms that support reproducible experiments in programming studies.
+  - title: Agentic Software Development and Human–Agent Interaction
+    text: >-
+      Studies and techniques on autonomous and semi-autonomous AI agents performing software
+      engineering tasks, including planning, coding, testing, debugging, and code review. This
+      includes studying human oversight, delegation, intervention, verification, trust, and the
+      division of work between developers and AI agents as observed through eye tracking.
 
+# Shown at the end of the call, with a link to its own page (`url`).
 challenge:
-  title: Eye tracking data correction challenge
+  title: Eye Tracking Data Correction Challenge
+  url: /challenge/
   paragraphs:
     - >-
       New this year, EMIP 2027 runs a research competition on automated correction of eye
@@ -48,10 +54,44 @@ challenge:
       in programming research, and participants are invited to present their approaches at
       EMIP 2027.
 
+# Submission section: the kinds of contributions, then label/text rows (HTML allowed).
+contributions_intro: "The workshop will be devoted to presenting new research results. We invite several types of contributions:"
+contributions:
+  - New research results
+  - New ideas and work in progress
+  - Demos
+  - Tools and datasets
+  - Contributions to the data challenge
+
 submission:
-  - label: Full papers
-    text: Up to 8 pages (single column) plus references. Every paper goes through one full review cycle.
+  - label: Papers
+    text: Up to 8 pages (ACM two-column template), plus references.
   - label: Work in progress
-    text: Up to 4 pages (single column). Lightly reviewed and not published in the proceedings.
+    text: >-
+      Up to 4 pages (ACM two-column template), plus references. These will be reviewed
+      lightly, but not published in the proceedings. There is the option to showcase
+      work in progress as a poster at the workshop.
+  - label: Format
+    text: >-
+      Prepare your submission following the
+      <a href="https://etra.acm.org/2027/submissionprocess.html">ETRA paper template instructions</a>,
+      using the <a href="https://authors.acm.org/proceedings/production-information/taps-production-workflow">ACM article template</a>.
+      Submissions must be written in English.
   - label: Review
-    text: EMIP runs its own submission and review process.
+    text: >-
+      Double-anonymous: no submission may reveal its authors’ identities. Each submission
+      will be reviewed by three members of the program committee.
+  - label: Submit
+    text: >-
+      Via the Precision Conference System (PCS):
+      <a href="https://new.precisionconference.com/user/login?society=etra">new.precisionconference.com</a>.
+  - label: Presentation
+    text: If a submission is accepted, at least one author of the paper is required to attend the workshop and present the paper in person.
+  - label: Publication
+    text: >-
+      Accepted papers will be published in the ACM Digital Library as part of the ETRA
+      Workshop Proceedings. ACM has transitioned to 100% Open Access, so all publications,
+      including EMIP 2027, will be Open Access. Authors have two primary options for
+      publishing Open Access articles with ACM: the ACM OPEN institutional model or paying
+      Article Processing Charges. See the
+      <a href="https://etra.acm.org/2027/workshops.html">ETRA 2027 workshop page</a> for details.

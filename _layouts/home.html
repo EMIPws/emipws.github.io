@@ -29,6 +29,7 @@ layout: default
       {%- if call.challenge -%}
       <h3 class="event-subhead" id="challenge">{{ call.challenge.title }}</h3>
       {%- for p in call.challenge.paragraphs -%}<p>{{ p }}</p>{%- endfor -%}
+      {%- if call.challenge.url -%}<p><a class="button" href="{{ call.challenge.url | relative_url }}">Challenge details, data and dates <span aria-hidden="true">→</span></a></p>{%- endif -%}
       {%- endif -%}
       {%- if call.source -%}<p class="event-note">{{ call.source }}</p>{%- endif -%}
     </div>
@@ -47,10 +48,16 @@ layout: default
   <section class="event-section" id="submission" aria-labelledby="submission-title">
     <h2 class="event-section__head" id="submission-title">Submission</h2>
     <div class="event-section__body">
+      {%- if call.contributions -%}
+      <p>{{ call.contributions_intro }}</p>
+      <ul class="topics">
+        {%- for c in call.contributions -%}<li>{{ c }}</li>{%- endfor -%}
+      </ul>
+      {%- endif -%}
       <dl class="rows rows--wide">
         {%- for s in call.submission -%}<div><dt>{{ s.label }}</dt><dd>{{ s.text }}</dd></div>{%- endfor -%}
       </dl>
-      <p class="event-note">The submission site and templates will be announced with the full call.</p>
+      {%- if next.submit_url -%}<p><a class="button" href="{{ next.submit_url }}">Submit via PCS <span aria-hidden="true">→</span></a></p>{%- endif -%}
     </div>
   </section>
 

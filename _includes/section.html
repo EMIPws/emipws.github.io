@@ -1,10 +1,13 @@
 {%- comment -%}
   Sets `section` to the website section this page belongs to (see `main` in
-  _data/navigation.yml): workshop, past, dataset, tools, about, or blank.
+  _data/navigation.yml): workshop, challenge, past, dataset, tools,
+  about, or blank.
 {%- endcomment -%}
 {%- assign section = '' -%}
 {%- if page.layout == 'home' -%}
   {%- assign section = 'workshop' -%}
+{%- elsif page.url == '/challenge/' -%}
+  {%- assign section = 'challenge' -%}
 {%- elsif page.url contains '/workshop/' or page.url == '/emip-2021-ii/' -%}
   {%- assign section = 'past' -%}
 {%- elsif page.url == '/distributed-data-collection/' -%}

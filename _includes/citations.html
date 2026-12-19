@@ -1,0 +1,26 @@
+{%- comment -%}
+  A list of papers from _data/papers.yml, each in APA and BibTeX, with a switch
+  between the two formats. Every switch on the page changes every list at once
+  (assets/js/emip.js); without JavaScript the switch is hidden and APA shows.
+
+  items:    a list of paper ids, or of {id, note} where `note` is a line shown
+            above the citation ("If you used the EMIP dataset, please cite:").
+  numbered: true for a reference list: items get "[1]", "[2]", ... and the ids
+            ref-1, ref-2, ... that in-text citations link to.
+{%- endcomment -%}
+<div class="cite-switch" role="group" aria-label="Citation format" hidden>
+  <button type="button" data-format="apa" aria-pressed="true">APA</button>
+  <button type="button" data-format="bibtex" aria-pressed="false">BibTeX</button>
+</div>
+<ol class="cite-list{% if include.numbered %} cite-list--numbered{% endif %}" data-format="apa">
+  {%- for item in include.items -%}
+  {%- assign pid = item.id | default: item -%}
+  {%- assign paper = site.data.papers[pid] %}
+  <li{% if include.numbered %} id="ref-{{ forloop.index }}"{% endif %}>
+    {%- if item.note -%}<p class="cite-note">{{ item.note }}</p>{%- endif -%}
+    {%- if include.numbered -%}<span class="cite-num">[{{ forloop.index }}]</span>{%- endif -%}
+    <p class="cite-apa">{{ paper.apa }} <a href="https://doi.org/{{ paper.doi }}">https://doi.org/{{ paper.doi }}</a></p>
+    <pre class="cite-bibtex"><code>{{ paper.bibtex | escape }}</code></pre>
+  </li>
+  {%- endfor %}
+</ol>
