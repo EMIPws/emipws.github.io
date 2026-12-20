@@ -9,12 +9,6 @@
         <li><a href="{{ link.url }}" rel="noopener">{{ link.label }}</a></li>
         {%- endif -%}
       {%- endfor -%}
-      {%- unless site.atom_feed.hide -%}
-        <li><a href="{{ site.atom_feed.path | default: '/feed.xml' | relative_url }}">RSS feed</a></li>
-      {%- endunless -%}
-      {%- if site.repository -%}
-        <li><a href="https://github.com/{{ site.repository }}">Site source</a></li>
-      {%- endif -%}
     </ul>
     <p class="site-footer__copy">&copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}</p>
   </div>
