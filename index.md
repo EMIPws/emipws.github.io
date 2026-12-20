@@ -1,15 +1,13 @@
 ---
-sidebar:
-  nav: "main"
+layout: home
 ---
 
-**The [Fourteenth International Workshop on Eye Movements in Programming 2026](/workshop/emip-2026/) will be held on Monday, June 1st, 2026! It is co-located with the [2026 ACM Symposium of Eye Tracking Research & Applications (ETRA)](http://etra.acm.org/2026/) in Marrakech, Morocco. Please check our [call for papers](/workshop/emip-2026/) and [program](/workshop/emip-2026-program/)!**
+We are inviting contributions to the 15th International Workshop on Eye Movements in Programming (EMIP 2027), co-located with the ACM Symposium on Eye Tracking Research & Applications (ETRA) in Pamplona, Spain, from June 7 to 10, 2027.
 
+Studying eye gaze data has great potential to enhance both research and practice in software engineering and computing education. By examining gaze behavior, we can gain valuable insights into the cognitive processes behind programming, shedding light on the human factors that influence programming efficacy and learning.
 
-The [Thirteenth International Workshop on Eye Movements in Programming 2025](/workshop/emip-2025/) was held on the 26th of May 2025 (9:00 am - 5:00 pm, JST)! It was co-located with the [2025 ACM Symposium of Eye Tracking Research & Applications (ETRA)](http://etra.acm.org/2025/) in Tokyo, Japan. Please check our [call for papers](/workshop/emip-2025/) and [program](/workshop/emip-2025-program/)!
+The 15th International Workshop on Eye Movements in Programming aims to advance the methodological, theoretical and applied perspectives of eye movement research in programming, and addresses the cognitive challenges and opportunities specific to software engineering. By bringing together experts and researchers from various disciplines, the workshop fosters interdisciplinary dialogue and new strategies for using eye tracking to improve both programming performance and educational outcomes.
 
+EMIP 2027 is planned as a hybrid, half-day mini conference. The program includes a keynote, paper presentations with feedback, a poster session for work in progress, and a slot for the [data correction challenge](/challenge/).
 
-Programming education and practice mainly focus on writing code, while the reading skills are often taken for granted. Reading occurs in debugging, maintenance and the learning of programming languages. It provides the essential basis for comprehension. By analyzing behavioral data such as gaze during code reading processes, we explore this essential part of programming.
-
-
-Follow us on [Twitter](https://twitter.com/emipws) or [Facebook](https://www.facebook.com/emipws/) for news and updates.
+Follow us on [LinkedIn](https://www.linkedin.com/company/eye-movements-in-programming), [X](https://x.com/emipws), or [Facebook](https://www.facebook.com/emipws/) for news and updates.

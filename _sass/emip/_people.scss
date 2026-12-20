@@ -1,0 +1,58 @@
+.people {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  /* At least two portraits per row, even on phones. */
+  grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+  gap: 2rem 1.25rem;
+}
+.prose .people > li::before { display: none; }
+.prose .people > li { margin: 0; }
+
+.person {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  line-height: 1.35;
+}
+
+.person__photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  margin: 0 0 0.6rem !important;
+  background: var(--paper-2);
+  filter: grayscale(0.15);
+}
+
+.person__photo--initials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--serif);
+  font-size: 2.5rem;
+  font-weight: 400;
+  color: var(--muted);
+  border: 1px solid var(--rule-soft);
+}
+
+.person__name {
+  font-weight: 600;
+  font-size: 1.0625rem;
+}
+.person__name a { color: var(--ink); text-decoration-color: var(--rule); }
+.person__name a:hover { color: var(--accent); text-decoration-color: currentColor; }
+
+.person__role {
+  font-family: var(--sans);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--accent-ink);
+}
+
+.person__affiliation {
+  font-size: 0.9375rem;
+  color: var(--muted);
+}

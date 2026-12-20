@@ -1,0 +1,70 @@
+{%- comment -%}
+  Side menu: the pages of the section this page is in (section.html sets
+  `section`). On wide screens it is a column on the left; on smaller ones it is
+  the panel behind the Menu button, which also lists the website's sections.
+{%- endcomment -%}
+{%- assign next = site.data.emip -%}
+<nav class="site-menu" id="site-menu" aria-label="In this section">
+  <ul class="site-menu__list site-menu__top">
+    {%- for link in site.data.navigation.main -%}
+    <li><a href="{{ link.url | relative_url }}"{% if link.section == section %} aria-current="page"{% endif %}>{{ link.title }}</a></li>
+    {%- endfor -%}
+  </ul>
+
+  {%- case section -%}
+  {%- when 'workshop' or 'challenge' -%}
+  {%- comment -%} The challenge page is part of this year's workshop: same list, with it marked. {%- endcomment %}
+  <p class="site-menu__label">EMIP {{ next.year }}</p>
+  <ul class="site-menu__list">
+    {%- for item in site.data.navigation.workshop -%}
+    <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+    {%- endfor -%}
+  </ul>
+
+  {%- when 'past' -%}
+  <p class="site-menu__label">Past workshops</p>
+  {%- comment -%}
+    Every workshop before this year's, newest first (_data/editions.yml);
+    `menu_label` tells apart two workshops in one year (2021a, 2021b).
+  {%- endcomment %}
+  <ul class="site-menu__years">
+    {%- for e in site.data.editions -%}
+      {%- if e.year >= next.year -%}{%- continue -%}{%- endif -%}
+      {%- assign prefix = '/workshop/emip-' | append: e.year -%}
+      {%- assign here = false -%}
+      {%- if page.url == e.url -%}{%- assign here = true -%}
+      {%- elsif e.url contains '/workshop/' and page.url contains prefix -%}{%- assign here = true -%}{%- endif %}
+      <li><a href="{{ e.url | relative_url }}"{% if here %} aria-current="page"{% endif %}>{{ e.menu_label | default: e.year }}</a></li>
+    {%- endfor %}
+  </ul>
+  {%- comment -%} The year being viewed: its subpages (program, call for papers) from _data/navigation.yml. {%- endcomment -%}
+  {%- for e in site.data.editions -%}
+    {%- unless e.url contains '/workshop/' -%}{%- continue -%}{%- endunless -%}
+    {%- assign prefix = '/workshop/emip-' | append: e.year -%}
+    {%- unless page.url contains prefix -%}{%- continue -%}{%- endunless -%}
+    {%- assign group_name = 'emip-' | append: e.year -%}
+    {%- for item in site.data.navigation[group_name] -%}
+      {%- if item.url == e.url and item.children.size > 0 -%}
+  <ul class="site-menu__list site-menu__sub">
+    <li><a href="{{ e.url | relative_url }}"{% if page.url == e.url %} aria-current="page"{% endif %}>EMIP {{ e.year }}</a></li>
+    {%- for child in item.children -%}
+    <li><a href="{{ child.url | relative_url }}"{% if page.url == child.url %} aria-current="page"{% endif %}>{{ child.title }}</a></li>
+    {%- endfor -%}
+  </ul>
+      {%- endif -%}
+    {%- endfor -%}
+    {%- break -%}
+  {%- endfor -%}
+  <ul class="site-menu__list site-menu__more">
+    <li><a href="{{ '/workshop/previous-workshops/' | relative_url }}"{% if page.url == '/workshop/previous-workshops/' %} aria-current="page"{% endif %}>Workshop list</a></li>
+  </ul>
+
+  {%- when 'dataset' or 'tools' or 'about' -%}
+  {%- for link in site.data.navigation.main -%}{%- if link.section == section -%}<p class="site-menu__label">{{ link.title }}</p>{%- endif -%}{%- endfor -%}
+  <ul class="site-menu__list">
+    {%- for item in site.data.navigation[section] -%}
+    <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+    {%- endfor -%}
+  </ul>
+  {%- endcase -%}
+</nav>

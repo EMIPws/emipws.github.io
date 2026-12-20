@@ -1,0 +1,120 @@
+# The next (or current) workshop: the homepage is built around it.
+# Update this file once a year. Leave a value empty to hide it.
+
+year: 2027
+ordinal: Fifteenth
+url: /
+
+# planned  -> date and call not out yet
+# open     -> call for papers is open (set paper_deadline and submit_url)
+# program  -> program is published (set program_url)
+status: open
+
+host: ETRA 2027
+host_name: ACM Symposium on Eye Tracking Research & Applications
+host_url: https://etra.acm.org/2027/
+place: Pamplona, Spain
+venue_note: At ETRA 2027, hosted in Pamplona
+# One sentence under the title in the banner.
+tagline: Bringing together researchers, educators, industry professionals, and technology developers interested in the use of eye tracking in software development.
+# Third fact under the banner (the first two are the dates and the place).
+format: Hybrid, half day
+format_note: Keynote, papers, posters and the data correction challenge
+host_dates: June 7–10, 2027
+workshop_date: To be announced
+paper_deadline: March 22, 2027
+submit_url: https://new.precisionconference.com/user/login?society=etra
+program_url:
+
+# Banner of the host city across the top of the homepage: one photo, or several
+# that slowly fade from one to the next (with a pause button). Each is a JPEG
+# about 2000 px wide plus an 800 px copy; `position` picks the part a wide
+# banner shows. `credit` and `source` give the photographer, shown small in the
+# corner of the banner while their photo is on screen.
+photos:
+  - src: /images/venues/2027-pamplona-river-walls-2000.jpg
+    small: /images/venues/2027-pamplona-river-walls-800.jpg
+    width: 2000
+    height: 1326
+    alt: The Arga river winding through autumn trees below Pamplona's old stone city walls and gate, with the city and hills behind
+    position: 50% 62%
+    credit: Maksym Diachenko
+    source: https://unsplash.com/photos/xA9pdG-fXQM
+  - src: /images/venues/2027-pamplona-plaza-facades-2000.jpg
+    small: /images/venues/2027-pamplona-plaza-facades-800.jpg
+    width: 2000
+    height: 1333
+    alt: Colourful old façades with balconies around the Plaza del Castillo under a blue sky
+    position: 50% 55%
+    credit: Alain Rouiller
+    source: https://unsplash.com/photos/Zyuw6xDXWEU
+  - src: /images/venues/2027-pamplona-bandstand-2000.jpg
+    small: /images/venues/2027-pamplona-bandstand-800.jpg
+    width: 2000
+    height: 1339
+    alt: The bandstand in the Plaza del Castillo with people around it and pastel buildings behind
+    position: 50% 60%
+    credit: David Vives
+    source: https://unsplash.com/photos/b87x69Td--k
+  - src: /images/venues/2027-pamplona-navarre-palace-2000.jpg
+    small: /images/venues/2027-pamplona-navarre-palace-800.jpg
+    width: 2000
+    height: 1339
+    alt: The Palace of Navarre with a fountain and flower beds in front
+    position: 50% 50%
+    credit: David Vives
+    source: https://unsplash.com/photos/mBxeW4Hkx6M
+  - src: /images/venues/2027-pamplona-ciudadela-2000.jpg
+    small: /images/venues/2027-pamplona-ciudadela-800.jpg
+    width: 2000
+    height: 1331
+    alt: Green lawns and the old bastions of the Ciudadela park, with city buildings and hills behind
+    position: 50% 55%
+    credit: Maksym Diachenko
+    source: https://unsplash.com/photos/y8VPEj-V5lY
+photo_license: Unsplash License
+photo_license_url: https://unsplash.com/license
+
+# Workshop organizers (name, affiliation, url, photo) and program committee
+# ("Name, Affiliation" lines). Until organizers are set, the homepage shows the
+# steering committee (_data/steering.yml); until the committee is set, "to be announced".
+organizers:
+  - name: Yasmine Elfares
+    affiliation: University of Glasgow, United Kingdom
+    photo: /images/portraits/web/elfares.jpg
+  - name: Naser Al Madi
+    affiliation: Colby College, USA
+    url: https://www.cs.colby.edu/nsalmadi
+    photo: /images/portraits/web/al-madi.jpg
+  - name: Teresa Busjahn
+    affiliation: HTW Berlin, Germany
+    url: https://www.htw-berlin.de/hochschule/personen/person/?eid=12337
+# Other roles (role, name, affiliation, url, photo), in their own section after
+# the program committee, headed by the role (or "Chairs" when there are several).
+chairs:
+  - role: Web chair
+    name: Anas Abuamar
+    affiliation: Colby College, USA
+    photo: /images/portraits/web/abuamar.jpg
+# Keynote speaker(s) (name, affiliation, url, photo); until set, "to be announced".
+keynote:
+program_committee:
+
+# Important dates, in order. All deadlines are Anywhere on Earth.
+dates:
+  - label: Paper deadline
+    date: March 22, 2027
+  - label: Notification
+    date: April 7, 2027
+  - label: Camera-ready
+    date: April 16, 2027
+  - label: Workshop
+    date: June 2027 at ETRA 2027 (June 7–10), day to be announced
+
+previous:
+  year: 2026
+  url: /workshop/emip-2026/
+  program_url: /workshop/emip-2026-program/
+  host: ETRA 2026
+  place: Marrakech, Morocco
+  papers: 5

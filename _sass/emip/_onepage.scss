@@ -1,0 +1,12 @@
+/* The header stays on screen; the homepage side menu jumps to its sections. */
+
+html { scroll-padding-top: 5rem; }
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+.masthead {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}

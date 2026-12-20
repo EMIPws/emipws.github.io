@@ -1,0 +1,75 @@
+.masthead {
+  border-bottom: 1px solid var(--rule);
+  background: var(--paper);
+}
+
+.masthead__inner {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem 2rem;
+  padding-block: 0.9rem;
+}
+
+.masthead__brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  color: var(--ink);
+  text-decoration: none;
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  line-height: 1.15;
+  margin-right: auto;
+}
+.masthead__brand:hover { color: var(--accent-ink); }
+.masthead__brand img { width: 40px; height: auto; display: block; }
+
+.masthead__nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+}
+
+.masthead__nav a {
+  font-family: var(--sans);
+  font-size: 0.9375rem;
+  color: var(--ink-2);
+  text-decoration: none;
+  padding-block: 0.3rem;
+  border-bottom: 1px solid transparent;
+}
+.masthead__nav a:hover { color: var(--ink); border-bottom-color: var(--rule); }
+.masthead__nav a[aria-current="page"] {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+}
+
+.masthead__toggle { display: none; }
+
+/* Below 64rem the top menu and the site menu share one panel behind the Menu
+   button (_shell.scss); without JS the top menu just wraps. */
+@media (max-width: 63.99rem) {
+  .masthead__inner { column-gap: 1rem; }
+  .js .masthead__toggle {
+    display: inline-block;
+    font: 500 0.9375rem/1 var(--sans);
+    color: var(--ink);
+    background: none;
+    border: 1px solid var(--rule);
+    padding: 0.5rem 0.75rem;
+    cursor: pointer;
+  }
+  .js .masthead__toggle[aria-expanded="true"] { background: var(--paper-2); }
+  .js .masthead__nav { display: none; }
+}
+@media (max-width: 40rem) {
+  .masthead__brand { font-size: 1.05rem; gap: 0.55rem; }
+  .masthead__brand span { max-width: 9.5rem; }
+  .masthead__brand img { width: 34px; }
+}

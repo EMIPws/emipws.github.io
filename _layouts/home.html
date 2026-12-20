@@ -1,22 +1,119 @@
 ---
-layout: archive
+layout: default
 ---
+{%- comment -%}
+  The homepage is only about this year's workshop (_data/emip.yml, call in
+  _data/call.yml): the banner of the host city (home-banner.html), then one
+  section per topic. Section ids are the targets of the homepage side menu
+  (`workshop` in _data/navigation.yml).
+{%- endcomment -%}
+{%- assign next = site.data.emip -%}
+{%- assign call = site.data.call -%}
 
-{{ content }}
+<div class="event">
 
-<h3 class="archive__subtitle">{{ site.data.ui-text[site.locale].recent_posts | default: "Recent Posts" }}</h3>
+  <section class="event-section" id="about" aria-labelledby="about-title">
+    <h2 class="event-section__head" id="about-title">About the workshop</h2>
+    <div class="event-section__body event-about">
+      {{ content }}
+    </div>
+  </section>
 
-{% if paginator %}
-  {% assign posts = paginator.posts %}
-{% else %}
-  {% assign posts = site.posts %}
-{% endif %}
+  <section class="event-section" id="call-for-papers" aria-labelledby="call-title">
+    <h2 class="event-section__head" id="call-title">Call for papers</h2>
+    <div class="event-section__body">
+      <p>{{ call.intro }}</p>
+      <ul class="topics">
+        {%- for topic in call.topics -%}<li><strong>{{ topic.title }}.</strong> {{ topic.text }}</li>{%- endfor -%}
+      </ul>
+      {%- if call.challenge -%}
+      <h3 class="event-subhead" id="challenge">{{ call.challenge.title }}</h3>
+      {%- for p in call.challenge.paragraphs -%}<p>{{ p }}</p>{%- endfor -%}
+      {%- if call.challenge.url -%}<p><a class="button" href="{{ call.challenge.url | relative_url }}">Challenge details, data and dates <span aria-hidden="true">→</span></a></p>{%- endif -%}
+      {%- endif -%}
+      {%- if call.source -%}<p class="event-note">{{ call.source }}</p>{%- endif -%}
+    </div>
+  </section>
 
-{% assign entries_layout = page.entries_layout | default: 'list' %}
-<div class="entries-{{ entries_layout }}">
-  {% for post in posts %}
-    {% include archive-single.html type=entries_layout %}
-  {% endfor %}
+  <section class="event-section" id="dates" aria-labelledby="dates-title">
+    <h2 class="event-section__head" id="dates-title">Important dates</h2>
+    <div class="event-section__body">
+      <dl class="rows">
+        {%- for d in next.dates -%}<div><dt>{{ d.label }}</dt><dd>{{ d.date }}</dd></div>{%- endfor -%}
+      </dl>
+      <p class="event-note">All deadlines are Anywhere on Earth (AoE).</p>
+    </div>
+  </section>
+
+  <section class="event-section" id="submission" aria-labelledby="submission-title">
+    <h2 class="event-section__head" id="submission-title">Submission</h2>
+    <div class="event-section__body">
+      {%- if call.contributions -%}
+      <p>{{ call.contributions_intro }}</p>
+      <ul class="topics">
+        {%- for c in call.contributions -%}<li>{{ c }}</li>{%- endfor -%}
+      </ul>
+      {%- endif -%}
+      <dl class="rows rows--wide">
+        {%- for s in call.submission -%}<div><dt>{{ s.label }}</dt><dd>{{ s.text }}</dd></div>{%- endfor -%}
+      </dl>
+      {%- if next.submit_url -%}<p><a class="button" href="{{ next.submit_url }}">Submit via PCS <span aria-hidden="true">→</span></a></p>{%- endif -%}
+    </div>
+  </section>
+
+  <section class="event-section" id="keynote" aria-labelledby="keynote-title">
+    <h2 class="event-section__head" id="keynote-title">Keynote speaker</h2>
+    <div class="event-section__body">
+      {%- if next.keynote -%}
+      {% include people-grid.html people=next.keynote %}
+      {%- else -%}
+      <p>The workshop opens with a keynote. The speaker will be announced here.</p>
+      {%- endif -%}
+    </div>
+  </section>
+
+  <section class="event-section" id="organizers" aria-labelledby="organizers-title">
+    <h2 class="event-section__head" id="organizers-title">Organizers</h2>
+    <div class="event-section__body">
+      {%- if next.organizers -%}
+      {% include people-grid.html people=next.organizers %}
+      {%- else -%}
+      <p class="event-note event-note--top">The steering committee is shown until the {{ next.year }} organizers are announced.</p>
+      {% include people-grid.html %}
+      {%- endif -%}
+    </div>
+  </section>
+
+  <section class="event-section" id="program-committee" aria-labelledby="pc-title">
+    <h2 class="event-section__head" id="pc-title">Program committee</h2>
+    <div class="event-section__body">
+      {%- if next.program_committee -%}
+      <ul class="pc-list">
+        {%- for m in next.program_committee -%}<li>{{ m }}</li>{%- endfor -%}
+      </ul>
+      {%- else -%}
+      <p>To be announced.</p>
+      {%- endif -%}
+    </div>
+  </section>
+
+  {%- if next.chairs %}
+  {%- comment -%} Other roles (web chair, ...): headed by the role when there is one, "Chairs" otherwise. {%- endcomment -%}
+  {%- if next.chairs.size == 1 -%}{%- assign chairs_title = next.chairs.first.role -%}{%- else -%}{%- assign chairs_title = 'Chairs' -%}{%- endif %}
+  <section class="event-section" id="chairs" aria-labelledby="chairs-title">
+    <h2 class="event-section__head" id="chairs-title">{{ chairs_title }}</h2>
+    <div class="event-section__body">
+      {% include people-grid.html people=next.chairs hide_role=true %}
+    </div>
+  </section>
+  {%- endif %}
+
+  <section class="event-section" id="co-located" aria-labelledby="colocated-title">
+    <h2 class="event-section__head" id="colocated-title">Co-located event</h2>
+    <div class="event-section__body">
+      <p>EMIP {{ next.year }} is a workshop of <a href="{{ next.host_url }}">{{ next.host }}</a>, the {{ next.host_name }}, held {{ next.host_dates }} in {{ next.place }}.</p>
+      <p><a class="button" href="{{ next.host_url }}">Visit {{ next.host }} <span aria-hidden="true">→</span></a></p>
+    </div>
+  </section>
+
 </div>
-
-{% include paginator.html %}

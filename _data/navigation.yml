@@ -1,71 +1,74 @@
-# main links
+# Top menu (every page): the sections of the website. `section` ties each one to
+# its side menu in _includes/site-menu.html.
 main:
-  - title: "EMIP 2026 Workshop"
-    url: /workshop/emip-2026/
-    children:
-      - title: "Program"
-        url: /workshop/emip-2026-program/
-  - title: "Previous Workshops"
+  - title: "EMIP '27"
+    url: /
+    section: workshop
+  - title: "Challenge '27"
+    url: /challenge/
+    section: challenge
+  - title: "Past workshops"
     url: /workshop/previous-workshops/
-    children:
-    - title: "EMIP 2013 Workshop"
-      url: /workshop/emip-2013/
-    - title: "EMIP 2014 Workshop"
-      url: /workshop/emip-2014/
-    - title: "EMIP 2015 Workshop"
-      url: /workshop/emip-2015/
-    - title: "EMIP 2017 Workshop"
-      url: /workshop/emip-2017/
-    - title: "EMIP 2018 Workshop"
-      url: /workshop/emip-2018/
-    - title: "EMIP 2019 Workshop"
-      url: /workshop/emip-2019/
-    - title: "EMIP 2020 Workshop"
-      url: /workshop/emip-2020/
-    - title: "EMIP 2021 Workshop"
-      url: /workshop/emip-2021/
-    - title: "EMIP 2022 Workshop"
-      url: /workshop/emip-2022/
-    - title: "EMIP 2023 Workshop"
-      url: /workshop/emip-2023/
-    - title: "EMIP 2024 Workshop"
-      url: /workshop/emip-2024/
-    - title: "EMIP 2025 Workshop"
-      url: /workshop/emip-2025/
-  - title: "Distributed Data Collection"
-    url: /distributed-data-collection/
-    children:
-    - title: "Call for Contributions"
-      url: /call-for-contributions/
-    - title: "Participating Labs"
-      url: /participating-labs/
-    - title: "Stimulus Material"
-      url: /stimulus-material/
-    - title: "Dataset"
-      url: /dataset/
-    - title: "Corrected Dataset"
-      url: /corrected-dataset/
-  - title: "Resources"
+    section: past
+  - title: "Dataset"
+    url: /dataset/
+    section: dataset
+  - title: "Tools and resources"
     url: /resources/
-    children:
-    - title: "Coding Scheme"
-      url: /coding-scheme/
-    - title: "Visualizations and Tools"
-      url: /visualizations-and-tools/
+    section: tools
+  - title: "About"
+    url: /about/
+    section: about
+
+# Side menu on the homepage: this year's workshop sections.
+workshop:
+  - title: "About"
+    url: /#about
+  - title: "Call for papers"
+    url: /#call-for-papers
+  - title: "Data challenge"
+    url: /challenge/
+  - title: "Dates"
+    url: /#dates
+  - title: "Submission"
+    url: /#submission
+  - title: "Keynote speaker"
+    url: /#keynote
   - title: "Organizers"
+    url: /#organizers
+  - title: "Program committee"
+    url: /#program-committee
+  - title: "Web chair"
+    url: /#chairs
+  - title: "Co-located event"
+    url: /#co-located
+
+# Side menus of the other sections (past workshops are listed from _data/editions.yml).
+dataset:
+  - title: "The EMIP dataset"
+    url: /dataset/
+  - title: "Corrected dataset and toolkit"
+    url: /corrected-dataset/
+  - title: "Stimulus material"
+    url: /stimulus-material/
+  - title: "Participating labs"
+    url: /participating-labs/
+  - title: "Call for contributions"
+    url: /call-for-contributions/
+tools:
+  - title: "Tools and resources"
+    url: /resources/
+  - title: "Coding scheme"
+    url: /coding-scheme/
+  - title: "Visualizations and tools"
+    url: /visualizations-and-tools/
+about:
+  - title: "About EMIP"
+    url: /about/
+  - title: "Steering committee"
     url: /organizers/
   - title: "Sponsors"
     url: /sponsors/
-
-
-  # - title: "About"
-  #   url: https://mmistakes.github.io/minimal-mistakes/about/
-  # - title: "Sample Posts"
-  #   url: /year-archive/
-  # - title: "Sample Collections"
-  #   url: /collection-archive/
-  # - title: "Sitemap"
-  #   url: /sitemap/
 
 previous-workshops:
   - title: "EMIP 2013 Workshop"
@@ -92,6 +95,8 @@ previous-workshops:
     url: /workshop/emip-2024/
   - title: "EMIP 2025 Workshop"
     url: /workshop/emip-2025/
+  - title: "EMIP 2026 Workshop"
+    url: /workshop/emip-2026/
 
 emip-2013:
   - title: "EMIP 2013 Workshop"
@@ -279,11 +284,6 @@ emip-2019:
     url: /workshop/emip-2018/
   - title: "EMIP 2019 Workshop"
     url: /workshop/emip-2019/
-    children:
-      - title: "Call for Papers"
-        url: /workshop/emip-2019-call-for-papers/
-      - title: "Program"
-        url: /workshop/emip-2019-program/
   - title: "EMIP 2020 Workshop"
     url: /workshop/emip-2020/
   - title: "EMIP 2021 Workshop"
@@ -525,3 +525,8 @@ emip-2026:
     children:
       - title: "Program"
         url: /workshop/emip-2026-program/
+
+emip-2027:
+  - title: "EMIP 2027 Workshop"
+    url: /workshop/emip-2027/
+    children: []

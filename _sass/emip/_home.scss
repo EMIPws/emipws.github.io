@@ -1,0 +1,56 @@
+/* Workshop archive table (homepage and Previous Workshops page). */
+.editions {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.975rem;
+  line-height: 1.4;
+}
+.editions th {
+  text-align: left;
+  font-size: 1rem;
+  padding: 0 1rem 0.4rem 0;
+  border-bottom: 1px solid var(--ink);
+}
+.editions td {
+  vertical-align: baseline;
+  padding: 0.65rem 1rem 0.65rem 0;
+  border-bottom: 1px solid var(--rule-soft);
+}
+.editions td:last-child { padding-right: 0; }
+.editions__year {
+  font-family: var(--mono);
+  font-size: 0.875rem;
+  width: 4.5rem;
+}
+.editions__year a { color: var(--ink); text-decoration: none; }
+.editions__theme,
+.editions__date {
+  display: block;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+.editions__theme { font-style: italic; }
+.editions__status {
+  margin-left: 0.5rem;
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  color: var(--muted);
+  border-bottom: 1px dotted var(--muted);
+}
+.editions tr.is-planned td { color: var(--ink-2); }
+
+/* On narrow screens the archive becomes a stacked list. */
+@media (max-width: 40rem) {
+  .editions thead { position: absolute; left: -9999px; }
+  .editions, .editions tbody, .editions tr, .editions td { display: block; }
+  .editions tr {
+    display: grid;
+    grid-template-columns: 3.5rem minmax(0, 1fr);
+    padding: 0.7rem 0;
+    border-bottom: 1px solid var(--rule-soft);
+  }
+  .editions td { border: 0; padding: 0; }
+  .editions__year { grid-row: span 3; width: auto; padding-top: 0.15rem !important; }
+  .editions td:nth-child(3) { color: var(--ink-2); font-size: 0.9rem; }
+  .editions td:nth-child(4) { font-size: 0.9rem; }
+}

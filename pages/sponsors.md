@@ -1,21 +1,12 @@
 ---
 layout: single
 permalink: /sponsors/
-header:
 title: "Sponsors"
-sidebar:
-  nav: "main"
 ---
+
 This series of workshops has been supported by:
 
-**2013 – Analyzing the expert’s gaze,**
+- **Joensuu University Foundation:** 2013, *Analyzing the expert's gaze*, and 2015, *Models to data*
+- **SMI (SensoMotoric Instruments):** 2014, *Analyzing the novice's gaze*, and 2015, *Models to data*
 
-**2015 – Models to data:**
-
-Joensuu University Foundation
-
-**2014 – Analyzing the novice’s gaze,**
-
-**2015 – Models to data:**
-
-![](/images/SMI-Logo.jpg)
+![SMI logo](/images/SMI-Logo.jpg)
